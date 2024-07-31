@@ -7,6 +7,14 @@ I was able to obtain 1000W aluminum resistors off ebay for a good price and moun
 There are two 8 ohm resistors at 1000W each in parallel - one of which is switched. When the switch is closed, a total of 4 ohms at 2000W is available on the banana connectors. The BNC connectors are handy for 
 connecting directly to the oscilloscope.
 
+This is the circuit. Again, reproduced from Tony B's instructions.
+
+![dummy_load_sch](https://github.com/user-attachments/assets/5483e01c-1f14-488e-8c62-a776aca7ffe9)
+
+And this is the artwork for the front panel, which was printed onto a piece of paper and transfered onto the metal enclosure.
+
+![dummy_load_panel](https://github.com/user-attachments/assets/19982bc6-8f05-4845-be24-f50709c75d3d)
+
 Below are a couple pics of the final product.
 
 ![IMG_20240731_164313240_HDR](https://github.com/user-attachments/assets/38040385-8841-4709-bb1c-3859c90e1311)
